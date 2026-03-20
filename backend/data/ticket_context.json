@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ac7ab0c5-4b0f-4d17-b879-e290a50274da",
+    "ticket_id": "77934a0f-563c-4d57-accc-b57e0b695e11",
+    "extracted_phone": null,
+    "user_details_available": true,
+    "user_details": {
+      "id": "6939443705cb5e09ddb734d3",
+      "mfoClientId": "ak_WodTB2rJ8Sob",
+      "journeyId": "65dd5c18-f2c4-491c-8bf0-82676ed3ee7e",
+      "OnboardingStatus": "completed",
+      "HolderDetails": {
+        "name": "HARICHANDRA LAXMAN CHAUDHARI",
+        "pan": "BVUPC5629R",
+        "dob": "1997-10-22T00:00:00.000Z",
+        "phone": "8669009231",
+        "can": "24114KB001",
+        "email": "harichandra.chaudhari@smallcase.com"
+      },
+      "flags": {
+        "mfuOnboarded": true,
+        "rtaOnboarded": true,
+        "nomineeUpdatePending": false
+      },
+      "CurrentStep": "canApproved",
+      "UserBankDetails": {
+        "accountNumber": "50100462817072",
+        "accountHolderName": "HARICHANDRA LAXMAN CHAUDHARI",
+        "bankName": "HDFC Bank",
+        "ifsc": "HDFC0006151",
+        "verificationStatus": "verified",
+        "bank": {
+          "cams": {
+            "minAmount": 1,
+            "maxAmount": 100000000,
+            "netBankingAllowed": true
+          }
+        }
+      },
+      "nomineeDetails": {
+        "nomineesDeclared": false,
+        "nominees": []
+      },
+      "delayedCanReasons": [],
+      "kycUpdates": [
+        {
+          "date": "2026-02-03T10:38:07.236Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-03T10:40:54.942Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-03T10:43:19.75Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-03T12:51:59.842Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T08:23:23.827Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T08:52:28.577Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T08:57:06.755Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T13:24:17.624Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T13:35:29.358Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-06T08:38:15.155Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-09T13:49:16.956Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-09T14:14:09.576Z",
+          "vendor": "NDML",
+          "status": "KYC Registd at CVL"
+        },
+        {
+          "date": "2026-03-09T10:01:23.672Z",
+          "vendor": "NDML",
+          "status": "KYC Registd at CVL"
+        },
+        {
+          "date": "2026-03-13T05:40:53.067Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-03-13T05:52:15.361Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-03-17T11:04:29.464Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        }
+      ],
+      "createdAt": "2025-12-10T09:58:15.387Z"
+    },
+    "screenshots": [],
+    "comments": [
+      {
+        "id": "90160173682005",
+        "author": "Harichandra Chaudhari",
+        "text": "🤖 Here are the mutual fund details for 8669009231 👇\n\n📋 MFO Lookup Details:\n• Phone: 8669009231\n• Sam ID: 659d8aec0b392ea66f33e805\n• PF MF User ID: 65aed1b593c81a03f3c0635d\n• PF MF User Type: INVESTMENT\n• Journey ID: 7f13b911-79ee-40a1-b2af-2f2e72f5c448\n• Onboarding Status: completed\n• Current Step: canApproved\n\n🔗 Redash MF user link: https://redash.util.smallcase.com/dashboards/554-mfo---sam-journey-tracker?p_countryCode=%2B91&p_phoneNo=8669009231\n\n(This is an Auto-generated comment)",
+        "created_at": "2026-03-18T13:30:01.348Z"
+      },
+      {
+        "id": "90160173678070",
+        "author": "Aryan Ramsamujh Maurya",
+        "text": "[ROTA QA — ✅ Approved]\n\n• SOP: SOP-03: KYC Validation Issue\n• Classification: investigate  |  Confidence: high\n\n📋 Actionable Steps:\n\n• Verify the user's actual KYC status on the NDML website using the provided PAN (BVUPC5629R) to confirm it is indeed 'Validated'.\n• Investigate the 'Latest KYC Update' date (2026-03-17) in the user's record to determine if it's a typo or a system error, as it is a future date.\n• Check MF Rota's logs or relevant system configurations to understand why it perceives the KYC status as 'Registered' when the user's record shows 'Validated'.\n• Identify if there is a data synchronization issue between the KYC validation source (NDML) and the MF Rota system.\n• Document all findings and determine if a backend fix or data update is required. If so, forward the ticket to the Integration team with detailed findings.",
+        "created_at": "2026-03-18T13:22:16.409Z"
+      },
+      {
+        "id": "90160173677930",
+        "author": "Harichandra Chaudhari",
+        "text": "🤖 Here are the mutual fund details for 8669009231 👇\n\n📋 MFO Lookup Details:\n• Phone: 8669009231\n• Sam ID: 659d8aec0b392ea66f33e805\n• PF MF User ID: 65aed1b593c81a03f3c0635d\n• PF MF User Type: INVESTMENT\n• Journey ID: 7f13b911-79ee-40a1-b2af-2f2e72f5c448\n• Onboarding Status: completed\n• Current Step: canApproved\n\n🔗 Redash MF user link: https://redash.util.smallcase.com/dashboards/554-mfo---sam-journey-tracker?p_countryCode=%2B91&p_phoneNo=8669009231\n\n(This is an Auto-generated comment)",
+        "created_at": "2026-03-18T13:21:08.610Z"
+      },
+      {
+        "id": "90160173677655",
+        "author": "Aryan Ramsamujh Maurya",
+        "text": "[ROTA QA — ✅ Approved]\n\nSOP: KYC Validation Issue\nClassification: investigate  |  Confidence: high\n\n📋 Actionable Steps:\n\nVerify the user's actual KYC status on the NDML website using the provided PAN (BVUPC5629R) to confirm it is indeed 'Validated'.\nConfirm the correct date of KYC validation, specifically investigating the '2026-03-17' entry to determine if it's a typo or a system error.\nInvestigate MF Rota's logs or relevant system configurations to understand why it perceives the KYC status as 'Registered' when the user's record shows 'Validated'.\nIdentify if there is a data synchronization issue between the KYC validation source and the MF Rota system.\nDocument all findings and determine if a backend fix or data update is required, then escalate to the appropriate team if necessary.",
+        "created_at": "2026-03-18T13:18:57.346Z"
+      },
+      {
+        "id": "90160173677315",
+        "author": "Harichandra Chaudhari",
+        "text": "🤖 Here are the mutual fund details for 8669009231 👇\n\n📋 MFO Lookup Details:\n• Phone: 8669009231\n• Sam ID: 659d8aec0b392ea66f33e805\n• PF MF User ID: 65aed1b593c81a03f3c0635d\n• PF MF User Type: INVESTMENT\n• Journey ID: 7f13b911-79ee-40a1-b2af-2f2e72f5c448\n• Onboarding Status: completed\n• Current Step: canApproved\n\n🔗 Redash MF user link: https://redash.util.smallcase.com/dashboards/554-mfo---sam-journey-tracker?p_countryCode=%2B91&p_phoneNo=8669009231\n\n(This is an Auto-generated comment)",
+        "created_at": "2026-03-18T13:17:15.457Z"
+      },
+      {
+        "id": "90160173675803",
+        "author": "Harichandra Chaudhari",
+        "text": "🤖 Here are the mutual fund details for 8669009231 👇\n\n📋 MFO Lookup Details:\n• Phone: 8669009231\n• Sam ID: 659d8aec0b392ea66f33e805\n• PF MF User ID: 65aed1b593c81a03f3c0635d\n• PF MF User Type: INVESTMENT\n• Journey ID: 7f13b911-79ee-40a1-b2af-2f2e72f5c448\n• Onboarding Status: completed\n• Current Step: canApproved\n\n🔗 Redash MF user link: https://redash.util.smallcase.com/dashboards/554-mfo---sam-journey-tracker?p_countryCode=%2B91&p_phoneNo=8669009231\n\n(This is an Auto-generated comment)",
+        "created_at": "2026-03-18T13:07:23.558Z"
+      }
+    ],
+    "created_at": "2026-03-18T13:30:05.629Z"
+  },
+  {
+    "id": "29176020-79a3-4625-a786-aa50f10d6bba",
+    "ticket_id": "65536486-3bb2-4bb2-953c-d94bda5d6ef7",
+    "extracted_phone": null,
+    "user_details_available": true,
+    "user_details": {
+      "id": "6939443705cb5e09ddb734d3",
+      "mfoClientId": "ak_WodTB2rJ8Sob",
+      "journeyId": "65dd5c18-f2c4-491c-8bf0-82676ed3ee7e",
+      "OnboardingStatus": "completed",
+      "HolderDetails": {
+        "name": "HARICHANDRA LAXMAN CHAUDHARI",
+        "pan": "BVUPC5629R",
+        "dob": "1997-10-22T00:00:00.000Z",
+        "phone": "8669009231",
+        "can": "24114KB001",
+        "email": "harichandra.chaudhari@smallcase.com"
+      },
+      "flags": {
+        "mfuOnboarded": true,
+        "rtaOnboarded": true,
+        "nomineeUpdatePending": false
+      },
+      "CurrentStep": "canApproved",
+      "UserBankDetails": {
+        "accountNumber": "50100462817072",
+        "accountHolderName": "HARICHANDRA LAXMAN CHAUDHARI",
+        "bankName": "HDFC Bank",
+        "ifsc": "HDFC0006151",
+        "verificationStatus": "verified",
+        "bank": {
+          "cams": {
+            "minAmount": 1,
+            "maxAmount": 100000000,
+            "netBankingAllowed": true
+          }
+        }
+      },
+      "nomineeDetails": {
+        "nomineesDeclared": false,
+        "nominees": []
+      },
+      "delayedCanReasons": [],
+      "kycUpdates": [
+        {
+          "date": "2026-02-03T10:38:07.236Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-03T10:40:54.942Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-03T10:43:19.75Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-03T12:51:59.842Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T08:23:23.827Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T08:52:28.577Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T08:57:06.755Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T13:24:17.624Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-04T13:35:29.358Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-06T08:38:15.155Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-09T13:49:16.956Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-02-09T14:14:09.576Z",
+          "vendor": "NDML",
+          "status": "KYC Registd at CVL"
+        },
+        {
+          "date": "2026-03-09T10:01:23.672Z",
+          "vendor": "NDML",
+          "status": "KYC Registd at CVL"
+        },
+        {
+          "date": "2026-03-13T05:40:53.067Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-03-13T05:52:15.361Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        },
+        {
+          "date": "2026-03-17T11:04:29.464Z",
+          "vendor": "NDML",
+          "status": "KYC Validated at CVL"
+        }
+      ],
+      "createdAt": "2025-12-10T09:58:15.387Z"
+    },
+    "screenshots": [],
+    "comments": [
+      {
+        "id": "90160173684160",
+        "author": "Harichandra Chaudhari",
+        "text": "🤖 Here are the mutual fund details for 8669009231 👇\n\n📋 MFO Lookup Details:\n• Phone: 8669009231\n• Sam ID: 659d8aec0b392ea66f33e805\n• PF MF User ID: 65aed1b593c81a03f3c0635d\n• PF MF User Type: INVESTMENT\n• Journey ID: 7f13b911-79ee-40a1-b2af-2f2e72f5c448\n• Onboarding Status: completed\n• Current Step: canApproved\n\n🔗 Redash MF user link: https://redash.util.smallcase.com/dashboards/554-mfo---sam-journey-tracker?p_countryCode=%2B91&p_phoneNo=8669009231\n\n(This is an Auto-generated comment)",
+        "created_at": "2026-03-18T13:44:27.998Z"
+      }
+    ],
+    "created_at": "2026-03-18T13:44:32.540Z"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "b2d4ab7b-eb52-45cb-bd60-a117a8d9d7c1",
+    "ticket_id": "77934a0f-563c-4d57-accc-b57e0b695e11",
+    "status": "completed",
+    "error": null,
+    "problem_description": "The MF Rota system is incorrectly showing the user's KYC status as 'Registered', despite the user's record indicating 'KYC Validated at CVL'. Additionally, the 'Latest KYC Update' date in the user's record is a suspicious future date (2026-03-17), suggesting a potential data entry error or system issue.",
+    "classification": "investigate",
+    "cause": "Likely a data synchronization issue between the KYC validation source (NDML) and the MF Rota system, or an incorrect data entry for the KYC update date, leading to a discrepancy in the perceived KYC status.",
+    "matched_sop": "SOP-03: KYC Validation Issue",
+    "reasoning": "The core issue revolves around a discrepancy in the user's KYC validation status as reported by different systems, which directly aligns with the scope of SOP-03. The classification is 'investigate' because the problem requires verifying external KYC status, checking for data inconsistencies (like the future date), and debugging internal system behavior to understand why MF Rota is misinterpreting the status.",
+    "confidence": "high",
+    "actionable_steps": [
+      "Verify the user's actual KYC status on the NDML website using PAN BVUPC5629R to confirm it is indeed 'Validated'.",
+      "Investigate the 'Latest KYC Update' date (2026-03-17) in the user's record to determine if it's a typo or a system error.",
+      "Check MF Rota's logs or relevant system configurations to understand why it perceives the KYC status as 'Registered' when the user's record shows 'Validated'.",
+      "Identify if there is a data synchronization issue between the KYC validation source (NDML) and the MF Rota system.",
+      "Document all findings and determine if a backend fix or data update is required. If so, forward the ticket to the Integration team with detailed findings."
+    ],
+    "original_actionable": [
+      "Verify the user's actual KYC status on the NDML website using PAN BVUPC5629R to confirm it is indeed 'Validated'.",
+      "Investigate the 'Latest KYC Update' date (2026-03-17) in the user's record to determine if it's a typo or a system error.",
+      "Check MF Rota's logs or relevant system configurations to understand why it perceives the KYC status as 'Registered' when the user's record shows 'Validated'.",
+      "Identify if there is a data synchronization issue between the KYC validation source (NDML) and the MF Rota system.",
+      "Document all findings and determine if a backend fix or data update is required. If so, forward the ticket to the Integration team with detailed findings."
+    ],
+    "created_at": "2026-03-18T13:30:17.745Z"
+  },
+  {
+    "id": "0826ea4c-8e44-43d6-a6cf-44169eae2365",
+    "ticket_id": "65536486-3bb2-4bb2-953c-d94bda5d6ef7",
+    "status": "failed",
+    "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 23.126597386s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.5-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"23s\"}]}}",
+    "problem_description": null,
+    "classification": "investigate",
+    "cause": null,
+    "matched_sop": null,
+    "reasoning": null,
+    "confidence": "low",
+    "actionable_steps": "AI analysis pending or failed. Use POST /api/tickets/:id/analyze to retry.",
+    "original_actionable": null,
+    "created_at": "2026-03-18T13:44:37.100Z"
+  }
+]

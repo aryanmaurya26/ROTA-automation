@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cdee0d9d-ea2c-49f6-b398-6438cd91b46d",
+    "ticket_id": "77934a0f-563c-4d57-accc-b57e0b695e11",
+    "clickup_ticket_id": "86d2bkkuz",
+    "sop_category": "SOP-03: KYC Validation Issue",
+    "ai_actionable": [
+      "Verify the user's actual KYC status on the NDML website using PAN BVUPC5629R to confirm it is indeed 'Validated'.",
+      "Investigate the 'Latest KYC Update' date (2026-03-17) in the user's record to determine if it's a typo or a system error.",
+      "Check MF Rota's logs or relevant system configurations to understand why it perceives the KYC status as 'Registered' when the user's record shows 'Validated'.",
+      "Identify if there is a data synchronization issue between the KYC validation source (NDML) and the MF Rota system.",
+      "Document all findings and determine if a backend fix or data update is required. If so, forward the ticket to the Integration team with detailed findings."
+    ],
+    "final_actionable": "Verify the user's actual KYC status on the NDML website using PAN BVUPC5629R to confirm it is indeed 'Validated'.\nInvestigate the 'Latest KYC Update' date (2026-03-17) in the user's record to determine if it's a typo or a system error.\nCheck MF Rota's logs or relevant system configurations to understand why it perceives the KYC status as 'Registered' when the user's record shows 'Validated'.\nIdentify if there is a data synchronization issue between the KYC validation source (NDML) and the MF Rota system.\nDocument all findings and determine if a backend fix or data update is required. If so, forward the ticket to the Integration team with detailed findings.",
+    "was_edited": false,
+    "qa_decision": "approved",
+    "resolved_at": "2026-03-18T13:30:53.358Z"
+  }
+]
